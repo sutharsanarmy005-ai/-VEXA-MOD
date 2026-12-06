@@ -1,4 +1,22 @@
 
+name: VEXA MOD Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check project ZIP
+        run: |
+          ls -la
+          unzip -l VEXA_MOD_AndroidStudio_Project.zip
+
 name: VEXA MOD APK Build
 
 on:
